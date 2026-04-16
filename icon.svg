@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background -->
+  <rect width="512" height="512" rx="96" fill="#2c2416"/>
+  <!-- Gold accent ring -->
+  <rect x="36" y="36" width="440" height="440" rx="76" fill="none" stroke="#c9a227" stroke-width="8" opacity="0.4"/>
+  <!-- Book pages suggestion -->
+  <rect x="120" y="130" width="272" height="260" rx="12" fill="#3d3020"/>
+  <rect x="132" y="142" width="248" height="236" rx="8" fill="#faf8f3"/>
+  <!-- Page lines -->
+  <line x1="160" y1="185" x2="352" y2="185" stroke="#ddd5c8" stroke-width="3"/>
+  <line x1="160" y1="210" x2="352" y2="210" stroke="#ddd5c8" stroke-width="3"/>
+  <line x1="160" y1="235" x2="320" y2="235" stroke="#ddd5c8" stroke-width="3"/>
+  <!-- Priority dots -->
+  <circle cx="165" cy="270" r="9" fill="#c0392b"/>
+  <line x1="183" y1="270" x2="310" y2="270" stroke="#c0392b" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <circle cx="165" cy="298" r="9" fill="#1a5fa8"/>
+  <line x1="183" y1="298" x2="330" y2="298" stroke="#1a5fa8" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <circle cx="165" cy="326" r="9" fill="#4a7c59"/>
+  <line x1="183" y1="326" x2="285" y2="326" stroke="#4a7c59" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <!-- Header bar -->
+  <rect x="132" y="142" width="248" height="32" rx="8" fill="#2c2416"/>
+  <!-- 유 character -->
+  <text x="256" y="168" text-anchor="middle" font-family="'Noto Sans KR', sans-serif" font-size="18" fill="#c9a227" font-weight="700">유민의 플래너</text>
+  <!-- Gold binding -->
+  <rect x="242" y="130" width="28" height="260" rx="6" fill="#c9a227" opacity="0.15"/>
+  <rect x="249" y="130" width="14" height="260" fill="#c9a227" opacity="0.08"/>
+</svg>

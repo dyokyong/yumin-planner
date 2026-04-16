@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>유민이의 플래너 — 앱 설치 가이드</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #0f1117; color: #e2e8f0; font-family: 'Noto Sans KR', sans-serif; padding: 32px 20px; max-width: 700px; margin: 0 auto; }
+  h1 { font-size: 1.6rem; background: linear-gradient(120deg, #fff, #c9a227); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 6px; }
+  .sub { color: #8892a4; font-size: 0.9rem; margin-bottom: 32px; }
+  .method { background: #1a1d27; border: 1px solid #2e3347; border-radius: 12px; padding: 24px; margin-bottom: 20px; }
+  .method-header { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+  .badge { background: #c9a227; color: #2c2416; font-weight: 700; font-size: 0.75rem; padding: 3px 10px; border-radius: 20px; }
+  .badge.easy { background: #68d391; color: #1a3a24; }
+  .badge.medium { background: #f6ad55; color: #3a2010; }
+  h2 { font-size: 1.1rem; color: #fff; }
+  ol { padding-left: 20px; }
+  li { margin-bottom: 10px; font-size: 0.9rem; color: #cbd5e0; line-height: 1.6; }
+  .code { background: #22263a; border: 1px solid #2e3347; border-radius: 6px; padding: 10px 14px; font-family: monospace; font-size: 0.85rem; color: #a78bfa; margin: 8px 0; word-break: break-all; }
+  .tip { background: #1e2a1e; border-left: 3px solid #68d391; padding: 10px 14px; border-radius: 0 6px 6px 0; font-size: 0.82rem; color: #9ae6b4; margin-top: 10px; }
+  .warn { background: #2a1e1e; border-left: 3px solid #fc8181; padding: 10px 14px; border-radius: 0 6px 6px 0; font-size: 0.82rem; color: #feb2b2; margin-top: 10px; }
+  .files { background: #22263a; border-radius: 8px; padding: 14px 18px; margin: 14px 0; font-size: 0.85rem; font-family: monospace; }
+  .files div { padding: 3px 0; color: #a78bfa; }
+  .files .folder { color: #f6ad55; }
+  a { color: #7c6af7; }
+</style>
+</head>
+<body>
+<h1>📲 유민이의 플래너 — 안드로이드 앱 설치 가이드</h1>
+<p class="sub">PWA(Progressive Web App)를 안드로이드 홈화면에 설치하는 방법입니다</p>
+
+<div class="method">
+  <div class="method-header">
+    <span class="badge easy">⭐ 가장 쉬움</span>
+    <h2>방법 1 — Netlify Drop (드래그 앤 드롭)</h2>
+  </div>
+  <ol>
+    <li><strong>아래 폴더</strong>를 통째로 준비하세요:<br>
+      <div class="files">
+        <div class="folder">📁 planner-pwa/</div>
+        <div>&nbsp;&nbsp;📄 index.html</div>
+        <div>&nbsp;&nbsp;📄 manifest.json</div>
+        <div>&nbsp;&nbsp;📄 sw.js</div>
+        <div>&nbsp;&nbsp;🖼 icon.svg</div>
+      </div>
+    </li>
+    <li>브라우저에서 <strong><a href="https://app.netlify.com/drop" target="_blank">app.netlify.com/drop</a></strong> 접속</li>
+    <li><code>planner-pwa</code> 폴더를 페이지에 <strong>드래그 앤 드롭</strong></li>
+    <li>자동으로 배포되며 <strong>https://랜덤이름.netlify.app</strong> 주소 생성</li>
+    <li>그 주소를 안드로이드 Chrome으로 접속</li>
+    <li>Chrome 우상단 메뉴 → <strong>"홈 화면에 추가"</strong> 또는 자동으로 배너 팝업</li>
+  </ol>
+  <div class="tip">✅ 회원가입 없이도 가능 (무료 / 90일 유지)</div>
+</div>
+
+<div class="method">
+  <div class="method-header">
+    <span class="badge medium">⭐⭐ 보통</span>
+    <h2>방법 2 — GitHub Pages (영구 무료 호스팅)</h2>
+  </div>
+  <ol>
+    <li><a href="https://github.com" target="_blank">github.com</a> 에서 새 저장소 생성 (예: <code>yumin-planner</code>)</li>
+    <li><code>planner-pwa/</code> 폴더 안의 파일들을 모두 업로드</li>
+    <li>저장소 Settings → <strong>Pages</strong> → Source: <strong>main branch</strong> 선택</li>
+    <li>몇 분 후 <strong>https://유저명.github.io/yumin-planner/</strong> 주소 생성</li>
+    <li>안드로이드 Chrome으로 접속 → 홈 화면에 추가</li>
+  </ol>
+  <div class="tip">✅ 무료 영구 호스팅 / 주소가 깔끔함</div>
+</div>
+
+<div class="method">
+  <div class="method-header">
+    <h2>📱 안드로이드에서 설치하는 방법</h2>
+  </div>
+  <ol>
+    <li>위 방법으로 생성된 <strong>https:// 주소</strong>를 안드로이드 Chrome으로 열기</li>
+    <li>몇 초 후 하단에 <strong>"홈 화면에 추가"</strong> 배너가 자동으로 뜸</li>
+    <li>또는 Chrome 우상단 <strong>⋮ 메뉴 → "홈 화면에 추가"</strong></li>
+    <li>이름 확인 후 <strong>"추가"</strong> 탭</li>
+    <li>홈화면에 <strong>앱 아이콘</strong>이 생성됨 🎉</li>
+    <li>앱 아이콘 탭 → 주소창 없이 전체화면으로 실행</li>
+  </ol>
+  <div class="warn">⚠️ 반드시 <strong>https://</strong> 주소여야 합니다. 로컬 file:// 에서는 PWA 설치 불가</div>
+</div>
+
+<div style="text-align:center; margin-top: 32px; color: #4a5568; font-size: 0.8rem;">
+  데이터는 각 기기의 브라우저 localStorage에 저장됩니다.<br>
+  여러 기기 동기화가 필요하다면 Firebase 연동이 필요해요.
+</div>
+</body>
+</html>
